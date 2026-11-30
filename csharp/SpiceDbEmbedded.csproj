@@ -30,9 +30,9 @@
     <InternalsVisibleTo Include="SpiceDbEmbedded.Tests"/>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Authzed.Net" Version="1.6.0"/>
+    <PackageReference Include="Authzed.Net" Version="1.7.2"/>
     <PackageReference Include="Grpc.Net.Client" Version="2.85.0"/>
-    <PackageReference Include="System.Text.Json" Version="10.0.14"/>
+    <PackageReference Include="System.Text.Json" Version="10.0.15"/>
   </ItemGroup>
 
   <Target Name="RenamePackageToNoVersion" AfterTargets="Pack">
